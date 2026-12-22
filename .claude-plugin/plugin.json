@@ -3,7 +3,7 @@
   "description": "Sinbo Precision CNC machining DFM review skill: 12-point quick screen, SP-01..SP-24 rule book, material / tolerance / finish tables and a zero-dependency calculator. Returns a BLOCKER / WARNING / NOTE review with concrete numbers.",
   "version": "1.0.0",
   "author": {
-    "name": "Sinbo Precision",
+    "name": "Dongguan SINBO Precision Mechanical Co.,Ltd.",
     "url": "https://sinbo-machining.com"
   },
   "homepage": "https://github.com/anohesinbocnc-create/sinbo-cnc-dfm-skill",

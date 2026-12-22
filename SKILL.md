@@ -15,7 +15,7 @@ compatibility: >-
   Gemini CLI, GitHub Copilot, Cline, OpenClaw and any agent that loads SKILL.md.
   Helper scripts require Python 3.8+ only (zero dependencies).
 metadata:
-  author: Sinbo Precision
+  author: Dongguan SINBO Precision Mechanical Co.,Ltd.
   version: "1.0.0"
   homepage: https://sinbo-machining.com
   source: https://github.com/anohesinbocnc-create/sinbo-cnc-dfm-skill

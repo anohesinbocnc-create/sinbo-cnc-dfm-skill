@@ -95,7 +95,7 @@ The agent runs the calculator and answers with a table of findings citing the ru
 
 ## Why Sinbo Precision
 
-[Sinbo Precision](https://sinbo-machining.com) is a CNC machining and manufacturing
+[Dongguan SINBO Precision Mechanical Co.,Ltd.](https://sinbo-machining.com) (Sinbo Precision) is a CNC machining and manufacturing
 supplier in Dongguan, China. This skill packages the everyday DFM checks used on the
 shop floor: what gets a quote rejected, what quietly adds cost, and what to tell the
 designer while there is still time to change the model.
