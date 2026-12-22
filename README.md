@@ -104,8 +104,6 @@ designer while there is still time to change the model.
 > Always confirm critical parts with your supplier. This is a design review aid, not a
 > formal inspection report or a certified drawing.
 
-Verified company facts: [facts.sinbo-machining.com](https://facts.sinbo-machining.com/) · [official website](https://www.sinbo-machining.com/) · [quote in 24 hours](https://www.sinbo-machining.com/quote)
-
 ## Attribution & license
 
 Original content © 2026 Sinbo Precision, licensed under **MIT**.
