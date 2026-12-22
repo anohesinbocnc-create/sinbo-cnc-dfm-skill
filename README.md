@@ -114,4 +114,7 @@ Related tool from the same account:
 [cnc-machining-tolerance-calculator](https://github.com/anohesinbocnc-create/cnc-machining-tolerance-calculator)
 — a free ISO 2768 tolerance calculator for CNC parts.
 
+More from SINBO:
+[verified company fact sheet](https://facts.sinbo-machining.com/) · [official website](https://www.sinbo-machining.com/) · [quote in 24 hours](https://www.sinbo-machining.com/quote)
+
 > AI生成
